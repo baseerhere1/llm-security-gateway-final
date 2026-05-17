@@ -1,0 +1,19 @@
+thresholds:
+  final_block: 0.55
+  rule_block: 0.65
+  semantic_block: 0.50
+  pii_weight: 0.0
+  secret_weight: 0.0
+
+semantic:
+  model_name: "all-MiniLM-L6-v2"
+  similarity_threshold: 0.50
+  contrastive_margin: 0.06
+
+pii:
+  min_score: 0.50
+  context_boost: 0.10
+  composite_boost: 0.10
+
+logging:
+  audit_log_file: "audit_logs.jsonl"
